@@ -3,7 +3,7 @@
 
 <h2>DESIGN 1</h2>
 <img width="150" alt="DESIGN 1" src="https://github.com/user-attachments/assets/e1fed709-2c57-4474-a582-fc4af49443b0"
-</td>
+</td>  
 
 <h2>DESIGN2</h2>
 <img width="150" alt="DESIGN 2" src="https://github.com/user-attachments/assets/7c9a5487-3d24-415e-b3b4-6e10c20fc2f1"
@@ -20,4 +20,9 @@
 <h2>DESIGN 5</h2>
 <img width="150" alt="DESIGN 5" src="https://github.com/user-attachments/assets/1c98f263-8af8-4f61-b091-9e7dfe1d508d"
 </td>
+
+
+<h2>FUNCTION CLUSTERING</h2>
+<img width="550" alt="FUNCTION CLUSTERING" src="https://github.com/user-attachments/assets/df6f6545-edb2-41b5-8992-6db7877e1338">
+
 
