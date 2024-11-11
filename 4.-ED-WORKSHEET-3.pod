@@ -1,16 +1,23 @@
 <h2>PUGH CHART</h2>
-<img width="455" alt="pugh chart" src="https://github.com/user-attachments/assets/44742a7c-1f36-4eb3-9602-5178362d89b2">
+<img width="600" alt="pugh chart" src="https://github.com/user-attachments/assets/44742a7c-1f36-4eb3-9602-5178362d89b2">
 
 <h2>DESIGN 1</h2>
+<img width="150" alt="DESIGN 1" src="https://github.com/user-attachments/assets/e1fed709-2c57-4474-a582-fc4af49443b0"
+</td>
 
-
-<h2>DESIGN 2</h2>
-
+<h2>DESIGN2</h2>
+<img width="150" alt="DESIGN 2" src="https://github.com/user-attachments/assets/7c9a5487-3d24-415e-b3b4-6e10c20fc2f1"
+</td>
 
 <h2>DESIGN 3</h2>
-
+<img width="150" alt="DESIGN 3" src="https://github.com/user-attachments/assets/b15e7fee-4f85-4147-81ea-0b4f4d2b765f"
+</td>
 
 <h2>DESIGN 4</h2>
-
+<img width="150" alt="DESIGN 4" src="https://github.com/user-attachments/assets/fda9a289-1fa3-4912-99c8-31e2c335b300"
+</td>
 
 <h2>DESIGN 5</h2>
+<img width="150" alt="DESIGN 5" src="https://github.com/user-attachments/assets/1c98f263-8af8-4f61-b091-9e7dfe1d508d"
+</td>
+
