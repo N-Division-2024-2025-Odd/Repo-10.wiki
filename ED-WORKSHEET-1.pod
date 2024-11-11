@@ -1,177 +1,152 @@
-`<!DOCTYPE html>`
-`<html lang="en">`
-`<head>`
-    `<meta charset="UTF-8">`
-    `<meta name="viewport" content="width=device-width, initial-scale=1.0">`
-    `<title>Table Example</title>`
-    `<style>`
-        `table {`
-            `width: 100%;`
-            `border-collapse: collapse;`
-            `margin: 20px 0;`
-        `}`
-        `th, td {`
-            `border: 1px solid #ddd;`
-            `padding: 8px;`
-            `text-align: left;`
-        `}`
-        `th {`
-            `background-color: #f2f2f2;`
-        `}`
-        `td {`
-            `background-color: #f9f9f9;`
-        `}`
-        `tr:nth-child(even) td {`
-            `background-color: #f1f1f1;`
-        `}`
-        `tr:hover td {`
-            `background-color: #f1f1f1;`
-        `}`
-    `</style>`
-`</head>`
-`<body>`
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SANDWICH PREPARING MACHINE</title>
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        table, th, td {
+            border: 1px solid black;
+        }
+        th, td {
+            padding: 8px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
 
-    `<table>`
-        `<thead>`
-            `<tr>`
-                `<th>Questions</th>`
-                `<th>Answers</th>`
-                `<th>Objectives</th>`
-                `<th>Constraints</th>`
-                `<th>Functions</th>`
-            `</tr>`
-        `</thead>`
-        `<tbody>`
-            `<!-- Row 1 -->`
-            `<tr>`
-                `<td>Question 1</td>`
-                `<td>Answer 1</td>`
-                `<td>Objective 1</td>`
-                `<td>Constraint 1</td>`
-                `<td>Function 1</td>`
-            `</tr>`
-            `<!-- Row 2 -->`
-            `<tr>`
-                `<td>Question 2</td>`
-                `<td>Answer 2</td>`
-                `<td>Objective 2</td>`
-                `<td>Constraint 2</td>`
-                `<td>Function 2</td>`
-            `</tr>`
-            `<!-- Row 3 -->`
-            `<tr>`
-                `<td>Question 3</td>`
-                `<td>Answer 3</td>`
-                `<td>Objective 3</td>`
-                `<td>Constraint 3</td>`
-                `<td>Function 3</td>`
-            `</tr>`
-            `<!-- Row 4 -->`
-            `<tr>`
-                `<td>Question 4</td>`
-                `<td>Answer 4</td>`
-                `<td>Objective 4</td>`
-                `<td>Constraint 4</td>`
-                `<td>Function 4</td>`
-            `</tr>`
-            `<!-- Row 5 -->`
-            `<tr>`
-                `<td>Question 5</td>`
-                `<td>Answer 5</td>`
-                `<td>Objective 5</td>`
-                `<td>Constraint 5</td>`
-                `<td>Function 5</td>`
-            `</tr>`
-            `<!-- Row 6 -->`
-            `<tr>`
-                `<td>Question 6</td>`
-                `<td>Answer 6</td>`
-                `<td>Objective 6</td>`
-                `<td>Constraint 6</td>`
-                `<td>Function 6</td>`
-            `</tr>`
-            `<!-- Row 7 -->`
-            `<tr>`
-                `<td>Question 7</td>`
-                `<td>Answer 7</td>`
-                `<td>Objective 7</td>`
-                `<td>Constraint 7</td>`
-                `<td>Function 7</td>`
-            `</tr>`
-            `<!-- Row 8 -->`
-            `<tr>`
-                `<td>Question 8</td>`
-                `<td>Answer 8</td>`
-                `<td>Objective 8</td>`
-                `<td>Constraint 8</td>`
-                `<td>Function 8</td>`
-            `</tr>`
-            `<!-- Row 9 -->`
-            `<tr>`
-                `<td>Question 9</td>`
-                `<td>Answer 9</td>`
-                `<td>Objective 9</td>`
-                `<td>Constraint 9</td>`
-                `<td>Function 9</td>`
-            `</tr>`
-            `<!-- Row 10 -->`
-            `<tr>`
-                `<td>Question 10</td>`
-                `<td>Answer 10</td>`
-                `<td>Objective 10</td>`
-                `<td>Constraint 10</td>`
-                `<td>Function 10</td>`
-            `</tr>`
-            `<!-- Row 11 -->`
-            `<tr>`
-                `<td>Question 11</td>`
-                `<td>Answer 11</td>`
-                `<td>Objective 11</td>`
-                `<td>Constraint 11</td>`
-                `<td>Function 11</td>`
-            `</tr>`
-            `<!-- Row 12 -->`
-            `<tr>`
-                `<td>Question 12</td>`
-                `<td>Answer 12</td>`
-                `<td>Objective 12</td>`
-                `<td>Constraint 12</td>`
-                `<td>Function 12</td>`
-            `</tr>`
-            `<!-- Row 13 -->`
-            `<tr>`
-                `<td>Question 13</td>`
-                `<td>Answer 13</td>`
-                `<td>Objective 13</td>`
-                `<td>Constraint 13</td>`
-                `<td>Function 13</td>`
-            `</tr>`
-            `<!-- Row 14 -->`
-            `<tr>`
-                `<td>Question 14</td>`
-                `<td>Answer 14</td>`
-                `<td>Objective 14</td>`
-                `<td>Constraint 14</td>`
-                `<td>Function 14</td>`
-            `</tr>`
-            `<!-- Row 15 -->`
-            `<tr>`
-                `<td>Question 15</td>`
-                `<td>Answer 15</td>`
-                `<td>Objective 15</td>`
-                `<td>Constraint 15</td>`
-                `<td>Function 15</td>`
-            `</tr>`
-            `<!-- Row 16 -->`
-            `<tr>`
-                `<td>Question 16</td>`
-                `<td>Answer 16</td>`
-                `<td>Objective 16</td>`
-                `<td>Constraint 16</td>`
-                `<td>Function 16</td>`
-            `</tr>`
-        `</tbody>`
-    `</table>`
+    <h2>OBJECTIVES CONSTRAINTS AND FUNCTIONS</h2>
 
-`</body>`
-`</html>`
+    <table>
+        <thead>
+            <tr>
+                <th>Question</th>
+                <th>Answer</th>
+                <th>Objective</th>
+                <th>Constraints</th>
+                <th>Function</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Row 1 -->
+            <tr>
+                <td>Width of machine</td>
+                <td>0.5ft</td>
+                <td>-</td>
+                <td>yes</td>
+                <td>-</td>
+            </tr>
+            <!-- Row 2 -->
+            <tr>
+                <td>Length of machine</td>
+                <td>1.5ft</td>
+                <td>-</td>
+                <td>yes</td>
+                <td>-</td>
+            </tr>
+            <!-- Row 3 -->
+            <tr>
+                <td>Colour of machine</td>
+                <td>black</td>
+                <td>yes</td>
+                <td>-</td>
+                <td>-</td>
+            </tr>
+            <!-- Row 4 -->
+            <tr>
+                <td>Time to prepare 1 sandwich</td>
+                <td>2 minutes</td>
+                <td>-</td>
+                <td>yes</td>
+                <td>-</td>
+            </tr>
+            <!-- Row 5 -->
+            <tr>
+                <td>Budget</td>
+                <td>Rs5000</td>
+                <td>-</td>
+                <td>yes</td>
+                <td>-</td>
+            </tr>
+            <!-- Row 6 -->
+            <tr>
+                <td>Alert after processing</td>
+                <td>yes</td>
+                <td>-</td>
+                <td>-</td>
+                <td>yes</td>
+            </tr>
+            <!-- Row 7 -->
+            <tr>
+                <td>Ingredient dispencing</td>
+                <td>yes</td>
+                <td>-</td>
+                <td>-</td>
+                <td>yes</td>
+            </tr>
+            <!-- Row 8 -->
+            <tr>
+                <td>Automatic bread taking</td>
+                <td>yes</td>
+                <td>-</td>
+                <td>-</td>
+                <td>yes</td>
+            </tr>
+            <!-- Row 9 -->
+            <tr>
+                <td>Safety features</td>
+                <td>yes</td>
+                <td>-</td>
+                <td>-</td>
+                <td>yes</td>
+            </tr>
+            <!-- Row 10 -->
+            <tr>
+                <td>Versatility</td>
+                <td>multi function</td>
+                <td>yes</td>
+                <td>-</td>
+                <td>-</td>
+            </tr>
+            <!-- Row 11 -->
+            <tr>
+                <td>Effience</td>
+                <td>reduce cooking time</td>
+                <td>yes</td>
+                <td>-</td>
+                <td>-</td>
+            </tr>
+            <!-- Row 12 -->
+            <tr>
+                <td>Energy effiency</td>
+                <td>consumes less energy</td>
+                <td>yes</td>
+                <td>-</td>
+                <td>-</td>
+            </tr>
+            <!-- Row 13 -->
+            <tr>
+                <td>Automatic or semiautomatic</td>
+                <td>semiautomatic</td>
+                <td>yes</td>
+                <td>-</td>
+                <td>-</td>
+            </tr>
+            <!-- Row 14 -->
+            <tr>
+                <td>pressing a bread</td>
+                <td>yes</td>
+                <td>-</td>
+                <td>-</td>
+                <td>yes</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
