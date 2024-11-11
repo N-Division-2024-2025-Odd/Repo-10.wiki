@@ -41,26 +41,45 @@
             <tr>
                 <td>1</td>
                 <td>Sense the placing of bread</td>
-                <td>Capacitive sensors</td>
-                <td>Optical sensors</td>
-                <td>Infrared sensors</td>
-                <td>Force or pressure sensors</td>
+                <td>Capacitive sensors 
+<img width="75" alt="CAPACITIVE SENSORS" src="https://github.com/user-attachments/assets/abbe7e29-4a1b-492a-a767-bf926dca7b17"></td>
+                <td>Optical sensors 
+<img width="75" alt="OPTICAL SENSORS" src="https://github.com/user-attachments/assets/8c759bc6-fb9a-4afa-bf73-d28f8f6ab8fd">
+</td>
+                <td>Infrared sensors 
+<img width="75" alt="INFRARED SENSORS" src="https://github.com/user-attachments/assets/cb37a235-c38d-4bb0-a521-d5f43b44a6d9">
+</td>
+                <td>Force or pressure sensors 
+<img width="75" alt="FORCE SENSORS" src="https://github.com/user-attachments/assets/d6678496-2800-4865-a865-b6c8a255ffaa">
+</td>
             </tr>
             <!-- Row 2 -->
             <tr>
                 <td>2</td>
                 <td>Moving the bread</td>
-                <td>Conveyor belt</td>
-                <td>Robotic arm</td>
-                <td>Linear actuators</td>
-                <td>Gear linkage </td>
+                <td>Conveyor belt 
+<img width="75" alt="CONVEYOR BELT" src="https://github.com/user-attachments/assets/f921ca6f-5202-4cee-8e06-537fd343d1dd">
+</td>
+                <td>Robotic arm 
+<img width="75" alt="ROBOTIC ARM" src="https://github.com/user-attachments/assets/d32f7152-9c9f-47e1-b9f4-6129628ad97f">
+</td>
+                <td>Linear actuators 
+<img width="75" alt="LINEAR ACTUATORS" src="https://github.com/user-attachments/assets/45ce288e-90c0-4dbb-b5b9-2d99b4e4a3a0">
+</td>
+                <td>Gear linkage 
+<img width="75" alt="GEAR LINKAGE" src="https://github.com/user-attachments/assets/c9192b3a-6f0e-4365-add8-a534d14b8a6c">
+ </td>
             </tr>
             <!-- Row 3 -->
             <tr>
                 <td>3</td>
                 <td>Indication before and after completion of task</td>
-                <td>LED indicator</td>
-                <td>beeper</td>
+                <td>LED indicator 
+<img width="75" alt="LED INDICATOR" src="https://github.com/user-attachments/assets/5a900636-d3a3-4341-a586-46355861f411">
+</td>
+                <td>beeper 
+<img width="75" alt="BEEPER" src="https://github.com/user-attachments/assets/cc0043f0-54d0-4843-8950-9986cf2b353e">
+</td>
                 <td></td>
                 <td></td>
             </tr>
@@ -68,26 +87,45 @@
             <tr>
                 <td>4</td>
                 <td>Storing of ingredients</td>
-                <td>Cylindrical containers</td>
-                <td>Cubic containers</td>
-                <td>Conical containers</td>
-                <td>Cuboid containers</td>
+                <td>Cylindrical containers 
+<img width="75" alt="CYLINDRICAL CONTAINERS" src="https://github.com/user-attachments/assets/2a257df4-6b26-46dd-856a-45644489f23b">
+</td>
+                <td>Cubic containers 
+<img width="75" alt="CUBIC CONTAINERS" src="https://github.com/user-attachments/assets/6611fcf9-ff40-4a69-8b77-d3fedefb7733">
+</td>
+                <td>Conical containers 
+<img width="75" alt="CONICAL CONTAINERS" src="https://github.com/user-attachments/assets/a0c3e21d-ecb5-4bb7-bd13-4b1a8b676822">
+</td>
+                <td>Cuboid containers 
+<img width="75" alt="CUBOID CONTAINERS" src="https://github.com/user-attachments/assets/4a375553-e8be-45a1-bf4a-361b2e992322">
+</td>
             </tr>
             <!-- Row 5 -->
             <tr>
                 <td>5</td>
-                <td>Automatic bread taking</td>
-                <td>Robotic</td>
-                <td>Machine</td>
-                <td>Timer sensing machine</td>
+                <td>Automatic bread taking 
+</td>
+                <td>Robotic 
+<img width="75" alt="ROBOTIC ARM" src="https://github.com/user-attachments/assets/376a2c6d-ef84-4065-bd45-c67cb3d6ed74">
+</td>
+                <td>Machine 
+<img width="75" alt="MACHINE" src="https://github.com/user-attachments/assets/00d6572d-ba40-47a9-a8d8-a8a4b97fd12c">
+</td>
+                <td>Timer sensing machine 
+<img width="75" alt="TIMER SENSING BOX" src="https://github.com/user-attachments/assets/275203d8-1050-4e93-8e8b-467151e73606">
+</td>
                 <td></td>
             </tr>
             <!-- Row 6 -->
             <tr>
                 <td>6</td>
                 <td>Storing of sandwich</td>
-                <td>Cubic containers</td>
-                <td>Cuboid containers</td>
+                <td>Cubic containers 
+<img width="75" alt="CUBIC CONTAINERS" src="https://github.com/user-attachments/assets/897eb983-3980-47da-8401-d7d2af9395fb">
+</td>
+                <td>Cuboid containers 
+<img width="75" alt="CUBOID CONTAINERS" src="https://github.com/user-attachments/assets/1a1d9a30-666b-4bd1-b54a-540bb6ca3023">
+</td>
                 <td></td>
                 <td></td>
             </tr>
