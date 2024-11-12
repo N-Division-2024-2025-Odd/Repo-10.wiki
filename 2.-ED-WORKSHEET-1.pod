@@ -155,5 +155,8 @@
 <h2>2.PROBLEM DEFINITION</h2>
 
 <h2>2.1 PD VERSION 1.1</h2>
+PD 1: It is a automatic processing machine with free handling safety features. It is effective at cutting down on cooking time.It uses less energy and has the versatility of multiple functions. 
+ <h2>2.1 PD VERSION 1.2</h2>                                                                                                                                                                                                                          PD 2: It is a automatic processing machine with free handling safety characteristics. It is effective at cutting down on cooking time.has the versatility to perform multiple tasks while using less energy. This machine is 1.5 feet long and 0.5 feet wide. One sandwich takes two minutes to prepare, and the sandwich machine has a 5000 rupee budget.      
+ <h2>2.1 PD VERSION 1.3</h2>                                                                                                                                                                                  PD 3: It is a automatic processing machine with free handling safety features. It is effective at cutting down on cooking time.possesses the multifunctionality and lower energy use.This machine is 1.5 feet long and 0.5 feet wide. One sandwich takes two minutes to prepare, and the sandwich machine has a 5000 rupee budget.This machine can do things like alert you when the materials are finished dispensing, heating the bread, frying vegetables, melting cheese, creating multilayered sandwiches, pressing the bread, and finally taking bread automatically.
 
 
