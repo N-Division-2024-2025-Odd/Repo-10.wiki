@@ -33,7 +33,7 @@
 </head>
 <body>
 
-<h2>TEAM INFORMATION</h2>
+<h2>1.TEAM INFORMATION</h2>
 
 <table>
     <thead>
@@ -94,7 +94,7 @@
 </html>
 
 
-<h2>GATHERING PERTINENT INFORMATION</h2>
+<h2>2.GATHERING PERTINENT INFORMATION</h2>
 OVERVIEW OF THE PROJECT:
 
 
