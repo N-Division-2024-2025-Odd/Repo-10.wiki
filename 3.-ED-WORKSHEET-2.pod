@@ -185,10 +185,10 @@
 </style>
 </head>
 <body>
+
+
   <h2>FUNCTION TREE</h2>
-
- <img width="565" alt="FUNCTION TREE" src="https://github.com/user-attachments/assets/64cc15e0-f3ea-47f7-a636-943c2d43a147">
-
+<img width="531" alt="image" src="https://github.com/user-attachments/assets/95c46100-9f16-450a-800e-03f6b55a5b28" />
 
 
 
