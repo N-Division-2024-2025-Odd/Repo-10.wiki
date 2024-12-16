@@ -1,0 +1,63 @@
+<h2>5.1 SELECTED DESIGN:</h2>
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/77f81be1-98a4-448d-bfb2-3f89a191412b"/>
+
+
+<h2>5.2 PRODUCT ARCHITECTURE:</h2>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table with Serial Numbers and Subsystems</title>
+    <style>
+        table {
+            width: 50%;
+            border-collapse: collapse;
+            margin: 20px auto;
+        }
+        th, td {
+            padding: 10px;
+            border: 1px solid #ddd;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Sl. No</th>
+                <th>Subsystems</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Indication</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Storage</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Dispencing</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
+
+<h2>5.3 FUNCTION CLUSTERING:</h2>
+
+
+
+
+
