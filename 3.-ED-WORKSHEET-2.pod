@@ -51,32 +51,32 @@
             <!-- Row 4 -->
             <tr>
                 <td></td>
-                <td>Pouring of sauce on the bread</td>
+                <td>Placing a bread on the top</td>
             </tr>
             <!-- Row 5 -->
             <tr>
                 <td></td>
-                <td>Placing a bread on the top</td>
+                <td>Storing the bread,vegetables</td>
             </tr>
             <!-- Row 6 -->
             <tr>
                 <td></td>
-                <td>Storing the bread,vegetables,sauce</td>
+                <td>Dispencing of bread,vegetables</td>
             </tr>
             <!-- Row 7 -->
             <tr>
                 <td></td>
-                <td>Dispencing of bread,vegetables,sauce</td>
+                <td>Alerting after completion</td>
             </tr>
             <!-- Row 8 -->
             <tr>
                 <td></td>
-                <td>Alerting after completion</td>
+                <td>Automatic bread taking</td>
             </tr>
             <!-- Row 9 -->
             <tr>
                 <td></td>
-                <td>Automatic bread taking</td>
+                <td></td>
             </tr>
         </tbody>
     </table>
