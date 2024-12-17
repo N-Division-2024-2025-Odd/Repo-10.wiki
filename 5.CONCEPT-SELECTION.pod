@@ -82,9 +82,9 @@
     <table>
         <!-- Table Header -->
         <tr>
-            <th>SUB1</th>
-            <th>SUB2</th>
-            <th>SUB3</th>
+            <th>SUBSYSTEM1</th>
+            <th>SUBSYSTEM2</th>
+            <th>SUBSYSTEM3</th>
         </tr>
         <!-- Table Rows (16 rows) -->
         <tr>
@@ -113,29 +113,24 @@
             <td></td>
         </tr>
         <tr>
-            <th>SUB1</th>
-            <th>SUB2</th>
-            <th>SUB3</th>
+            <th>SUBSYSTEM2</th>
+            <th>SUBSYSTEM1</th>
+            <th>SUBSYSTEM3</th>
         </tr>
         <tr>
-            <td>Row 7, Column 1</td>
-            <td>Row 7, Column 2</td>
-            <td>Row 7, Column 3</td>
+            <td>spatial</td>
+            <td>yes</td>
+            <td>yes</td>
         </tr>
         <tr>
-            <td>Row 8, Column 1</td>
-            <td>Row 8, Column 2</td>
-            <td>Row 8, Column 3</td>
+            <td>data</td>
+            <td>yes</td>
+            <td>yes</td>
         </tr>
         <tr>
-            <td>Row 9, Column 1</td>
-            <td>Row 9, Column 2</td>
-            <td>Row 9, Column 3</td>
-        </tr>
-        <tr>
-            <td></td>
-            <td></td>
-            <td></td>
+            <td>material</td>
+            <td>yes</td>
+            <td>yes</td>
         </tr>
         <tr>
             <td></td>
@@ -143,24 +138,29 @@
             <td></td>
         </tr>
         <tr>
-           <th>SUB1</th>
-            <th>SUB2</th>
-            <th>SUB3</th>
+            <td></td>
+            <td></td>
+            <td></td>
         </tr>
         <tr>
-            <td>Row 13, Column 1</td>
-            <td>Row 13, Column 2</td>
-            <td>Row 13, Column 3</td>
+           <th>SUBSYSTEM3</th>
+            <th>SUBSYSTEM1</th>
+            <th>SUBSYSTEM2</th>
         </tr>
         <tr>
-            <td>Row 14, Column 1</td>
-            <td>Row 14, Column 2</td>
-            <td>Row 14, Column 3</td>
+            <td>spatial</td>
+            <td>no</td>
+            <td>yes</td>
         </tr>
         <tr>
-            <td>Row 15, Column 1</td>
-            <td>Row 15, Column 2</td>
-            <td>Row 15, Column 3</td>
+            <td>data</td>
+            <td>no</td>
+            <td>no</td>
+        </tr>
+        <tr>
+            <td>material</td>
+            <td>no</td>
+            <td>yes</td>
         </tr>
     </table>
 
